@@ -1,5 +1,8 @@
 FedEx Logistics Supply Chain — Exploratory Data Analysis (EDA)
 
+## Video Presentation
+- Walkthrough (5–7 min): [Watch on Google Drive](https://drive.google.com/file/d/14_6g38E4o6hOefJ6C04yZ_SirKkj0dxt/view?usp=sharing)
+
 An end-to-end exploratory data analysis of the SCMS Delivery History Dataset (10,324 shipment records across 33 attributes and 43 destination countries). This project follows the UBM (Univariate → Bivariate → Multivariate) visualization framework to uncover delivery delay drivers, freight cost patterns, contracting bottlenecks, and data-hygiene risks.
 
 Project Overview
